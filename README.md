@@ -1,6 +1,5 @@
 19<br>
-Russia, Kazan<br>
-python<br>
+python, typescript<br>
 
 <!---
 klaym3r/klaym3r is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
